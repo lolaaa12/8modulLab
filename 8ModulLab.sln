@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "8ModulLab", "8ModulLab\8ModulLab.csproj", "{CCF8E939-D486-4417-8187-C6EC67D37E46}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CCF8E939-D486-4417-8187-C6EC67D37E46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCF8E939-D486-4417-8187-C6EC67D37E46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCF8E939-D486-4417-8187-C6EC67D37E46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCF8E939-D486-4417-8187-C6EC67D37E46}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C4DAD6B4-44C2-4A82-B058-6856F81AAE29}
+	EndGlobalSection
+EndGlobal
